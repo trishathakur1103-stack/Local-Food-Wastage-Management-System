@@ -6,10 +6,10 @@ st.set_page_config(page_title="Local Food Wastage Management System", layout="wi
 
 # Load Data
 
-providers = pd.read_csv("../data/providers_data.csv")
-receivers = pd.read_csv("../data/receivers_data.csv")
-food = pd.read_csv("../data/food_listings_data.csv")
-claims = pd.read_csv("../data/claims_data.csv")
+providers = pd.read_csv("data/providers_data.csv")
+receivers = pd.read_csv("data/receivers_data.csv")
+food = pd.read_csv("data/food_listings_data.csv")
+claims = pd.read_csv("data/claims_data.csv")
 
 st.title("🍽️ Local Food Wastage Management System")
 
